@@ -1,18 +1,3 @@
-`# FL2025: Group &lt;Group Number&gt; &lt;Project Name&gt;
-
-Name your repository using the following format:  
-**SP2025_Group_&lt;Group Number&gt;**  
-(Example: FL2025_Group_9)
-
-## Team Members -- email -- github
-- **Mehak Sharma**: mehak@wustl.edu; mehaksharma30
-- **Sangwon Bae**: b.sangwon@wustl.edu; paper-n-pen
-- **Yikang Wang**: w.yikang@wustl.edu; wangyk55
-
-
-## TA
-Yiren Kang
-
 ## Objectives
 A real-time tutoring platform that connects students with tutors for instant help in specific subjects. Students can post queries, tutors can accept them, and they can collaborate using an interactive whiteboard and chat system.
 
@@ -40,20 +25,3 @@ A real-time tutoring platform that connects students with tutors for instant hel
 - **Responsive Design**: Professional UI that works on all devices
 - **Authentication**: JWT-based secure authentication
 - **AI Chatbot**: Site-wide AI assistant powered by Ollama (LLaMA models)
-
-
-## How to Run
-We recommend using Docker for an easy setup. Follow these steps:
-1. **Clone the Repository**  
-   ```bash
-   git clone <repository_url>
-   cd <repository_directory>
-   ```
-2. **Build and Run with Docker**  
-   Make sure you have Docker installed. Then run:
-   ```bash
-   docker-compose up --build -d
-   ```
-3. **Access the Application**  
-   Open your browser and navigate to `http://localhost:80` to access the application.
-`
